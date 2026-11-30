@@ -16,5 +16,5 @@ jobs:
       - name: Update Badges
         uses: pemtajo/badge-readme@main
         with:
-          CREDLY_USER: Pedro Sinzato
+          CREDLY_USER: pedro-sinzato
           NUMBER_LAST_BADGES: 10
